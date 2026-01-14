@@ -1,0 +1,21 @@
+# LinkedIn Bot Dependencies
+
+# Web automation
+selenium>=4.15.0
+webdriver-manager>=4.0.1
+
+# Environment and config
+python-dotenv>=1.0.0
+
+# HTTP requests (for API interactions)
+requests>=2.31.0
+
+# Database
+# sqlite3 is built-in
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Optional: Anti-detection (use if standard Chrome doesn't work)
+# undetected-chromedriver>=3.5.0

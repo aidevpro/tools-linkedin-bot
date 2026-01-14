@@ -1,0 +1,52 @@
+{
+  "messages": [
+    {
+      "message_id": "f745a712",
+      "prospect_id": "8b9eb765",
+      "site": "aidevedge",
+      "text": "",
+      "created_at": "2026-01-13T17:52:35.010923",
+      "status": "replied",
+      "sent_at": null,
+      "response_text": "Hello Alec,\n\nI hope you are doing well. I believe that you are currently seeking new job opportunities. Is that correct?\n\nIf so, please let me know, and we can assist you in finding the perfect job in minimal time with our outstanding service. \n\nI look forward to hearing from you!\n\nThanks,\nChirag",
+      "response_at": "2026-01-13T17:52:35.010923"
+    },
+    {
+      "message_id": "1ae7c55c",
+      "prospect_id": "e652e149",
+      "site": "aidevedge",
+      "text": "",
+      "created_at": "MONDAY",
+      "status": "replied",
+      "sent_at": null,
+      "response_text": "Hi Alec,\n\nI hope you're having a great day! I noticed your experience as a Senior Salesforce Developer and your impressive skills in Lightning Web Components and Apex Programming.\n\nOur client is currently looking for someone with your background to join their team. They value developers who can lead projects and innovate with Salesforce tools. Given your expertise, this role could be a great fit for you.\n\nI see that you're open to new opportunities, and I'd love to discuss your experience further. If you're interested, let's set up a time to chat. It would be great to explore how this opportunity aligns with your career goals.\n\nLooking forward to hearing from you soon!\n\nSarfaraz\nCall: 317-315-8901\nsarfaraz.md@bcforward.com\nhttp://www.bcforward.com",
+      "response_at": "MONDAY"
+    },
+    {
+      "message_id": "a0d2bc99",
+      "prospect_id": "6905c10d",
+      "site": "aidevedge",
+      "text": "",
+      "created_at": "2026-01-13T17:52:50.148867",
+      "status": "replied",
+      "sent_at": null,
+      "response_text": "Hi I'm reaching out to see if you'd be interested in a job opportunity || Salesforce Lighting Developer|| Cupertino, CA || Please let me know if you are available to discuss.\n\n\n\n\n\nThanks,\n\nArpit Gaur",
+      "response_at": "2026-01-13T17:52:50.148867"
+    },
+    {
+      "message_id": "b7af3ab6",
+      "prospect_id": "5d4f333b",
+      "site": "aidevedge",
+      "text": "",
+      "created_at": "2026-01-13T17:52:55.946858",
+      "status": "replied",
+      "sent_at": null,
+      "response_text": "Hi I'm reaching out to see if you'd be interested in a job opportunity || Salesforce Lighting Developer|| Cupertino, CA || Please let me know if you are available to discuss.\n\n\n\n\n\nThanks,\n\nArpit Gaur",
+      "response_at": "2026-01-13T17:52:55.946858"
+    }
+  ],
+  "stats": {
+    "total": 4,
+    "sent": 0
+  }
+}

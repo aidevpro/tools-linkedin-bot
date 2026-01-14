@@ -1,0 +1,13 @@
+{
+    "default": "main",
+    "accounts": {
+        "main": {
+            "email": "",
+            "password": ""
+        },
+        "secondary": {
+            "email": "secondary@example.com",
+            "password": "secure_password"
+        }
+    }
+}

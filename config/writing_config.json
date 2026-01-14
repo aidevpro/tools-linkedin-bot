@@ -1,0 +1,25 @@
+{
+  "post": {
+    "max_length": 3000,
+    "model": "gpt-4o",
+    "max_tokens": 500,
+    "forbidden_patterns": ["—", "–"],
+    "rules": [
+      "NO emojis unless specifically relevant",
+      "NO hashtag spam (1-3 relevant hashtags max at the end)",
+      "NO em-dashes (— or –). Use commas, periods, or colons instead.",
+      "NO generic LinkedIn phrases like 'Excited to announce...', 'Thrilled to share...', 'Agree?'",
+      "NO engagement bait questions like 'What do you think?' at the end",
+      "Write like a thoughtful professional who has real experience",
+      "Be direct, insightful, add genuine value",
+      "Share hard-won lessons, contrarian takes, or unique perspectives",
+      "Sound like someone who builds things, not someone who talks about building things"
+    ],
+    "good_examples": [
+      "Most AI projects fail not because of the AI, but because teams skip the boring stuff: data quality, clear success metrics, and user research. The tech is the easy part.",
+      "After 10 years in tech, the pattern is clear: the companies that win aren't the ones with the best tech. They're the ones that ship fast, learn from users, and iterate relentlessly.",
+      "Unpopular opinion: remote work isn't about location flexibility. It's about output over presence. If your company still measures success by hours in seats, remote won't fix your culture problems."
+    ]
+  },
+  "brand_voice_default": "Professional thought leader. Insightful but approachable. Shares real experience, not platitudes."
+}

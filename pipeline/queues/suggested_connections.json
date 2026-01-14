@@ -1,0 +1,45 @@
+{
+  "connections": [
+    {
+      "username": "sarahchen",
+      "display_name": "Sarah Chen",
+      "profile_url": "https://linkedin.com/in/sarahchen",
+      "headline": "AI/ML Engineer at Google | Building the future of developer tools",
+      "site": "aidevedge",
+      "status": "pending",
+      "added_at": "2026-01-12T10:35:00"
+    },
+    {
+      "username": "marcusj",
+      "display_name": "Marcus Johnson",
+      "profile_url": "https://linkedin.com/in/marcusj",
+      "headline": "Senior Software Engineer | Claude Code advocate | Startup advisor",
+      "site": "aidevedge",
+      "status": "pending",
+      "added_at": "2026-01-12T11:20:00"
+    },
+    {
+      "username": "alexrivera",
+      "display_name": "Alex Rivera",
+      "profile_url": "https://linkedin.com/in/alexrivera",
+      "headline": "Tech Lead @ Anthropic | Obsessed with developer productivity",
+      "site": "aidevedge",
+      "status": "approved",
+      "added_at": "2026-01-12T12:05:00"
+    },
+    {
+      "username": "davidpark",
+      "display_name": "David Park",
+      "profile_url": "https://linkedin.com/in/davidpark",
+      "headline": "Autonomous Systems Engineer | Tesla, Waymo alumni | Building self-driving RVs",
+      "site": "autoroamer",
+      "status": "pending",
+      "added_at": "2026-01-12T13:35:00"
+    }
+  ],
+  "stats": {
+    "total": 4,
+    "sent": 0,
+    "accepted": 0
+  }
+}
